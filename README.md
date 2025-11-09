@@ -46,7 +46,7 @@ npm install
 npm run dev
 
 # 4. Open in browser
-# Visit http://localhost:3000
+# Visit https://performance-dash-board-il2q2zzt5-vdnsathwikys-projects.vercel.app/
 \`\`\`
 
 The dashboard will automatically start with sample data and begin streaming real-time updates.
